@@ -8,6 +8,22 @@ Iniciando sistema fullstack nodejs e react
 
 -Express + Mysql2 + TiDB
 
+
+
+## Passo a passo da criação do sistema
+-Criando primeiro o banco de dados (TiDB Cloud) e as tabelas (usuarios, agendamentos, noticias);
+-Alimentando as tabelas para posterior teste e testar as formas de buscar
+-Criar o model com base nas buscas em sql para gerar em seguida a API
+-Criar a API
+
+## 1. Lista de endpoints
+POST /agendamento (Criar novo agendamento)
+
+GET /agendamentos (Retorna todos os agendamentos)
+GET /clientes/:cpf/agendamentos (Retorna todos os agendamentos de um cliente pelo CPF)
+GET /clientes/:cpf/total  (Retorna o total consumido por um cliente pelo CPF)
+GET /agendamentos/status/:status (Retornando os agendamentos pendentes)
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
